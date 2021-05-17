@@ -8,5 +8,5 @@
 #
 
 conf = {
-    'REMOTE': True  # if true the application can be run on aws, otherwise it uses the params to run locally
+    'REMOTE': True  # if true the application can run on aws, otherwise it uses the params to run locally
 }
